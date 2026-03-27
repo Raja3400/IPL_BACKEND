@@ -56,6 +56,7 @@ firebase:
 ipl:
   import:
     base-path: ${IPL_IMPORT_BASE_PATH:seed/ipl2026}
+    run-on-startup: ${IPL_IMPORT_RUN_ON_STARTUP:false}
 
 logging:
   level:

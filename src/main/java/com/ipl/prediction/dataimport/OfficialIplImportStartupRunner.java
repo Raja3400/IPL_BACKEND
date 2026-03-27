@@ -2,6 +2,7 @@ package com.ipl.prediction.dataimport;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
 import org.springframework.boot.ApplicationArguments;
 import org.springframework.boot.ApplicationRunner;
 import org.springframework.context.annotation.Profile;
@@ -9,6 +10,7 @@ import org.springframework.stereotype.Component;
 
 @Component
 @Profile("!test")
+@ConditionalOnProperty(name = "ipl.import.run-on-startup", havingValue = "true")
 public class OfficialIplImportStartupRunner implements ApplicationRunner {
 
     private static final Logger log = LoggerFactory.getLogger(OfficialIplImportStartupRunner.class);
