@@ -1,0 +1,27 @@
+{
+    "seasonFolder":  "ipl2026",
+    "sourceType":  "OFFICIAL_IPL",
+    "sourceUrls":  [
+                       "https://www.iplt20.com/matches/fixtures",
+                       "https://documents.iplt20.com/bcci/documents/1773233174530_TATA%20IPL%20Schedule%202026_Part%201.pdf",
+                       "https://www.iplt20.com/teams",
+                       "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+                   ],
+    "counts":  {
+                   "tournaments":  1,
+                   "teams":  10,
+                   "venues":  13,
+                   "players":  173,
+                   "matches":  72,
+                   "matchSquads":  2497
+               },
+    "assumptions":  [
+                        "Only official 2026 first-phase fixtures from the published schedule PDF are imported in this sprint.",
+                        "Official schedule sources expose city-level venues consistently; venue names therefore use the official city label.",
+                        "Official playing squad PDF does not publish player roles reliably, so role is stored as null.",
+                        "Pre-match playing XI is not officially published in the source set, so match squads include full team squads with isPlayingXi null.",
+                        "Matches after number 20 are refreshed from the official IPL fixtures page feed surfaced by the current fixtures experience.",
+                        "A dedicated internal sample fixture (match 71) is included for CSK vs MI on 2026-03-26 23:00 IST so prediction, admin result entry, scoring, and leaderboard flows can be tested safely.",
+                        "A dedicated internal sample fixture (match 72) is included for SRH vs MI on 2026-03-27 12:40 IST so prediction, admin result entry, scoring, and leaderboard flows can be tested safely."
+                    ]
+}

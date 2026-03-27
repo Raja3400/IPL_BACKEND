@@ -1,0 +1,16 @@
+{
+    "id":  2026,
+    "name":  "Indian Premier League",
+    "seasonYear":  2026,
+    "startDate":  "2026-03-28",
+    "endDate":  "2026-04-12",
+    "status":  "ACTIVE",
+    "timezone":  "Asia/Kolkata",
+    "sourceType":  "OFFICIAL_IPL",
+    "sourceUrls":  [
+                       "https://www.iplt20.com/matches/fixtures",
+                       "https://documents.iplt20.com/bcci/documents/1773233174530_TATA%20IPL%20Schedule%202026_Part%201.pdf",
+                       "https://www.iplt20.com/teams",
+                       "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+                   ]
+}

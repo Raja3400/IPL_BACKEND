@@ -1,0 +1,1006 @@
+[
+  {
+    "playerName": "Ruturaj Gaikwad",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "MS Dhoni",
+    "role": "WICKET_KEEPER"
+  },
+  {
+    "playerName": "Sanju Samson",
+    "role": "WICKET_KEEPER"
+  },
+  {
+    "playerName": "Dewald Brevis",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Ayush Mhatre",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Kartik Sharma",
+    "role": "WICKET_KEEPER"
+  },
+  {
+    "playerName": "Sarfaraz Khan",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Urvil Patel",
+    "role": "WICKET_KEEPER"
+  },
+  {
+    "playerName": "Anshul Kamboj",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Jamie Overton",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Ramakrishna Ghosh",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Prashant Veer",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Matthew William Short",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Aman Khan",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Zak Foulkes",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Shivam Dube",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Khaleel Ahmed",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Noor Ahmad",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Mukesh Choudhary",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Nathan Ellis",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Shreyas Gopal",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Gurjapneet Singh",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Akeal Hosein",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Matt Henry",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Rahul Chahar",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "KL Rahul",
+    "role": "WICKET_KEEPER"
+  },
+  {
+    "playerName": "Karun Nair",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "David Miller",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Ben Duckett",
+    "role": "WICKET_KEEPER"
+  },
+  {
+    "playerName": "Pathum Nissanka",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Sahil Parakh",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Prithvi Shaw",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Abishek Porel",
+    "role": "WICKET_KEEPER"
+  },
+  {
+    "playerName": "Tristan Stubbs",
+    "role": "WICKET_KEEPER"
+  },
+  {
+    "playerName": "Axar Patel",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Sameer Rizvi",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Ashutosh Sharma",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Vipraj Nigam",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Ajay Mandal",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Tripurana Vijay",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Madhav Tiwari",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Auqib Dar",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Nitish Rana",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Mitchell Starc",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "T. Natarajan",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Mukesh Kumar",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Dushmantha Chameera",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Lungisani Ngidi",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Kyle Jamieson",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Kuldeep Yadav",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Shubman Gill",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Jos Buttler",
+    "role": "WICKET_KEEPER"
+  },
+  {
+    "playerName": "Kumar Kushagra",
+    "role": "WICKET_KEEPER"
+  },
+  {
+    "playerName": "Anuj Rawat",
+    "role": "WICKET_KEEPER"
+  },
+  {
+    "playerName": "Tom Banton",
+    "role": "WICKET_KEEPER"
+  },
+  {
+    "playerName": "Glenn Phillips",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Nishant Sindhu",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Washington Sundar",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Mohd. Arshad Khan",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Sai Kishore",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Jayant Yadav",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Jason Holder",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Sai Sudharsan",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Shahrukh Khan",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Kagiso Rabada",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Mohammed Siraj",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Prasidh Krishna",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Manav Suthar",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Gurnoor Singh Brar",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Ishant Sharma",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Ashok Sharma",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Prithvi Raj Yarra",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Luke Wood",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Rahul Tewatia",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Rashid Khan",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Ajinkya Rahane",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Rinku Singh",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Angkrish Raghuvanshi",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Manish Pandey",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Cameron Green",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Finn Allen",
+    "role": "WICKET_KEEPER"
+  },
+  {
+    "playerName": "Tejasvi Singh",
+    "role": "WICKET_KEEPER"
+  },
+  {
+    "playerName": "Rahul Tripathi",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Tim Seifert",
+    "role": "WICKET_KEEPER"
+  },
+  {
+    "playerName": "Rovman Powell",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Anukul Roy",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Sarthak Ranjan",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Daksh Kamra",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Rachin Ravindra",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Ramandeep Singh",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Blessing Muzarabani",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Vaibhav Arora",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Matheesha Pathirana",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Kartik Tyagi",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Prashant Solanki",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Akash Deep",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Harshit Rana",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Umran Malik",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Sunil Narine",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Varun Chakaravarthy",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Rishabh Pant",
+    "role": "WICKET_KEEPER"
+  },
+  {
+    "playerName": "Aiden Markram",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Himmat Singh",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Matthew Breetzke",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Mukul Choudhary",
+    "role": "WICKET_KEEPER"
+  },
+  {
+    "playerName": "Akshat Raghuwanshi",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Josh Inglis",
+    "role": "WICKET_KEEPER"
+  },
+  {
+    "playerName": "Nicholas Pooran",
+    "role": "WICKET_KEEPER"
+  },
+  {
+    "playerName": "Mitchell Marsh",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Abdul Samad",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Shahbaz Ahamad",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Arshin Kulkarni",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Wanindu Hasaranga",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Ayush Badoni",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Mohammad Shami",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Avesh Khan",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "M. Siddharth",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Digvesh Singh",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Akash Singh",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Prince Yadav",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Arjun Tendulkar",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Anrich Nortje",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Naman Tiwari",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Mayank Yadav",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Mohsin Khan",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Rohit Sharma",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Surya Kumar Yadav",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Robin Minz",
+    "role": "WICKET_KEEPER"
+  },
+  {
+    "playerName": "Sherfane Rutherford",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Ryan Rickelton",
+    "role": "WICKET_KEEPER"
+  },
+  {
+    "playerName": "Quinton de Kock",
+    "role": "WICKET_KEEPER"
+  },
+  {
+    "playerName": "Danish Malewar",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "N. Tilak Varma",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Hardik Pandya",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Naman Dhir",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Mitchell Santner",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Raj Angad Bawa",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Atharva Ankolekar",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Mayank Rawat",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Corbin Bosch",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Will Jacks",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Shardul Thakur",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Trent Boult",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Mayank Markande",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Deepak Chahar",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Ashwani Kumar",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Raghu Sharma",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Mohammad Izhar",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Allah Ghazanfar",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Jasprit Bumrah",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Shreyas Iyer",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Nehal Wadhera",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Vishnu Vinod",
+    "role": "WICKET_KEEPER"
+  },
+  {
+    "playerName": "Harnoor Pannu",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Pyla Avinash",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Prabhsimran Singh",
+    "role": "WICKET_KEEPER"
+  },
+  {
+    "playerName": "Shashank Singh",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Marcus Stoinis",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Harpreet Brar",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Marco Jansen",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Azmatullah Omarzai",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Priyansh Arya",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Musheer Khan",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Suryansh Shedge",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Mitch Owen",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Cooper Connolly",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Ben Dwarshuis",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Dasun Shanaka",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Arshdeep Singh",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Yuzvendra Chahal",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Vyshak Vijaykumar",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Yash Thakur",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Xavier Bartlett",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Pravin Dubey",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Vishal Nishad",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Lockie Ferguson",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Riyan Parag",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Shubham Dubey",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Vaibhav Suryavanshi",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Donovan Ferreira",
+    "role": "WICKET_KEEPER"
+  },
+  {
+    "playerName": "Lhuan-dre Pretorius",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Ravi Singh",
+    "role": "WICKET_KEEPER"
+  },
+  {
+    "playerName": "Aman Rao Perala",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Shimron Hetmyer",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Yashasvi Jaiswal",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Dhruv Jurel",
+    "role": "WICKET_KEEPER"
+  },
+  {
+    "playerName": "Yudhvir Singh Charak",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Ravindra Jadeja",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Sam Curran",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Jofra Archer",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Tushar Deshpande",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Kwena Maphaka",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Ravi Bishnoi",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Sushant Mishra",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Yash Raj Punja",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Vignesh Puthur",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Brijesh Sharma",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Adam Milne",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Kuldeep Sen",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Sandeep Sharma",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Nandre Burger",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Rajat Patidar",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Devdutt Padikkal",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Virat Kohli",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Phil Salt",
+    "role": "WICKET_KEEPER"
+  },
+  {
+    "playerName": "Jitesh Sharma",
+    "role": "WICKET_KEEPER"
+  },
+  {
+    "playerName": "Jordan Cox",
+    "role": "WICKET_KEEPER"
+  },
+  {
+    "playerName": "Krunal Pandya",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Swapnil Singh",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Tim David",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Romario Shepherd",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Jacob Bethell",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Venkatesh Iyer",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Satvik Deswal",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Mangesh Yadav",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Vicky Ostwal",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Vihaan Malhotra",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Kanishk Chouhan",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Josh Hazlewood",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Rasikh Dar",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Suyash Sharma",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Bhuvneshwar Kumar",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Nuwan Thushara",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Abhinandan Singh",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Jacob Duffy",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Yash Dayal",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Ishan Kishan",
+    "role": "WICKET_KEEPER"
+  },
+  {
+    "playerName": "Aniket Verma",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Smaran Ravichandran",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Salil Arora",
+    "role": "WICKET_KEEPER"
+  },
+  {
+    "playerName": "Heinrich Klaasen",
+    "role": "WICKET_KEEPER"
+  },
+  {
+    "playerName": "Travis Head",
+    "role": "BATTER"
+  },
+  {
+    "playerName": "Harshal Patel",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Kamindu Mendis",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Harsh Dubey",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Brydon Carse",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Shivang Kumar",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Krains Fuletra",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Liam Livingstone",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Jack Edwards",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Abhishek Sharma",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Nitish Kumar Reddy",
+    "role": "ALL_ROUNDER"
+  },
+  {
+    "playerName": "Pat Cummins",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Zeeshan Ansari",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Jaydev Unadkat",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Eshan Malinga",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Sakib Hussain",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Onkar Tarmale",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Amit Kumar",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Praful Hinge",
+    "role": "BOWLER"
+  },
+  {
+    "playerName": "Shivam Mavi",
+    "role": "BOWLER"
+  }
+]

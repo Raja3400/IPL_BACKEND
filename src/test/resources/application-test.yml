@@ -1,0 +1,33 @@
+spring:
+  autoconfigure:
+    exclude: org.springframework.boot.autoconfigure.security.servlet.UserDetailsServiceAutoConfiguration
+  datasource:
+    url: jdbc:h2:mem:ipl_prediction;MODE=PostgreSQL;DB_CLOSE_DELAY=-1;DATABASE_TO_LOWER=TRUE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+app:
+  cors:
+    allowed-origins: http://localhost:5173,http://localhost:5174
+  auth:
+    jwt:
+      secret: test-secret-key-test-secret-key-test-secret-key-123456
+      expiration-minutes: 60
+    otp:
+      ttl-minutes: 5
+      demo-otp-enabled: true
+      store-type: in-memory
+  admin:
+    basic-auth:
+      username: admin
+      password: change-me

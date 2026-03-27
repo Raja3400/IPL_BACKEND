@@ -1,0 +1,10 @@
+INSERT INTO matches (id, tournament_id, match_number, stage, team1_id, team2_id, venue_id, match_start_time, timezone, status) VALUES (1, 1, 1, 'LEAGUE', 1, 2, 1, TIMESTAMP '2026-03-22 19:30:00', 'Asia/Kolkata', 'UPCOMING');
+INSERT INTO matches (id, tournament_id, match_number, stage, team1_id, team2_id, venue_id, match_start_time, timezone, status) VALUES (2, 1, 2, 'LEAGUE', 3, 4, 3, TIMESTAMP '2026-03-23 19:30:00', 'Asia/Kolkata', 'UPCOMING');
+INSERT INTO matches (id, tournament_id, match_number, stage, team1_id, team2_id, venue_id, match_start_time, timezone, status) VALUES (3, 1, 3, 'LEAGUE', 5, 6, 6, TIMESTAMP '2026-03-24 19:30:00', 'Asia/Kolkata', 'UPCOMING');
+INSERT INTO matches (id, tournament_id, match_number, stage, team1_id, team2_id, venue_id, match_start_time, timezone, status) VALUES (4, 1, 4, 'LEAGUE', 7, 8, 5, TIMESTAMP '2026-03-25 19:30:00', 'Asia/Kolkata', 'UPCOMING');
+INSERT INTO matches (id, tournament_id, match_number, stage, team1_id, team2_id, venue_id, match_start_time, timezone, status) VALUES (5, 1, 5, 'LEAGUE', 9, 10, 5, TIMESTAMP '2026-03-26 19:30:00', 'Asia/Kolkata', 'UPCOMING');
+INSERT INTO matches (id, tournament_id, match_number, stage, team1_id, team2_id, venue_id, match_start_time, timezone, status) VALUES (6, 1, 6, 'LEAGUE', 1, 3, 1, TIMESTAMP '2026-03-15 19:30:00', 'Asia/Kolkata', 'COMPLETED');
+INSERT INTO matches (id, tournament_id, match_number, stage, team1_id, team2_id, venue_id, match_start_time, timezone, status) VALUES (7, 1, 7, 'LEAGUE', 2, 4, 2, TIMESTAMP '2026-03-16 19:30:00', 'Asia/Kolkata', 'COMPLETED');
+INSERT INTO matches (id, tournament_id, match_number, stage, team1_id, team2_id, venue_id, match_start_time, timezone, status) VALUES (8, 1, 8, 'LEAGUE', 6, 9, 6, TIMESTAMP '2026-03-19 19:30:00', 'Asia/Kolkata', 'LIVE');
+INSERT INTO matches (id, tournament_id, match_number, stage, team1_id, team2_id, venue_id, match_start_time, timezone, status) VALUES (9, 1, 9, 'LEAGUE', 5, 7, 4, TIMESTAMP '2026-03-18 19:30:00', 'Asia/Kolkata', 'ABANDONED');
+

@@ -1,0 +1,119 @@
+[
+    {
+        "id": 3001,
+        "name": "M. Chinnaswamy Stadium",
+        "city": "Bengaluru",
+        "country": "India",
+        "timezone": "Asia/Kolkata",
+        "sourceType": "OFFICIAL_IPL",
+        "sourceUrl": "https://documents.iplt20.com/bcci/documents/1773233174530_TATA%20IPL%20Schedule%202026_Part%201.pdf"
+    },
+    {
+        "id": 3002,
+        "name": "Wankhede Stadium",
+        "city": "Mumbai",
+        "country": "India",
+        "timezone": "Asia/Kolkata",
+        "sourceType": "OFFICIAL_IPL",
+        "sourceUrl": "https://documents.iplt20.com/bcci/documents/1773233174530_TATA%20IPL%20Schedule%202026_Part%201.pdf"
+    },
+    {
+        "id": 3003,
+        "name": "Barsapara Cricket Stadium",
+        "city": "Guwahati",
+        "country": "India",
+        "timezone": "Asia/Kolkata",
+        "sourceType": "OFFICIAL_IPL",
+        "sourceUrl": "https://documents.iplt20.com/bcci/documents/1773233174530_TATA%20IPL%20Schedule%202026_Part%201.pdf"
+    },
+    {
+        "id": 3004,
+        "name": "Maharaja Yadavindra Singh International Cricket Stadium",
+        "city": "New Chandigarh",
+        "country": "India",
+        "timezone": "Asia/Kolkata",
+        "sourceType": "OFFICIAL_IPL",
+        "sourceUrl": "https://documents.iplt20.com/bcci/documents/1773233174530_TATA%20IPL%20Schedule%202026_Part%201.pdf"
+    },
+    {
+        "id": 3005,
+        "name": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium",
+        "city": "Lucknow",
+        "country": "India",
+        "timezone": "Asia/Kolkata",
+        "sourceType": "OFFICIAL_IPL",
+        "sourceUrl": "https://documents.iplt20.com/bcci/documents/1773233174530_TATA%20IPL%20Schedule%202026_Part%201.pdf"
+    },
+    {
+        "id": 3006,
+        "name": "Eden Gardens",
+        "city": "Kolkata",
+        "country": "India",
+        "timezone": "Asia/Kolkata",
+        "sourceType": "OFFICIAL_IPL",
+        "sourceUrl": "https://documents.iplt20.com/bcci/documents/1773233174530_TATA%20IPL%20Schedule%202026_Part%201.pdf"
+    },
+    {
+        "id": 3007,
+        "name": "M. A. Chidambaram Stadium",
+        "city": "Chennai",
+        "country": "India",
+        "timezone": "Asia/Kolkata",
+        "sourceType": "OFFICIAL_IPL",
+        "sourceUrl": "https://documents.iplt20.com/bcci/documents/1773233174530_TATA%20IPL%20Schedule%202026_Part%201.pdf"
+    },
+    {
+        "id": 3008,
+        "name": "Arun Jaitley Stadium",
+        "city": "Delhi",
+        "country": "India",
+        "timezone": "Asia/Kolkata",
+        "sourceType": "OFFICIAL_IPL",
+        "sourceUrl": "https://documents.iplt20.com/bcci/documents/1773233174530_TATA%20IPL%20Schedule%202026_Part%201.pdf"
+    },
+    {
+        "id": 3009,
+        "name": "Narendra Modi Stadium",
+        "city": "Ahmedabad",
+        "country": "India",
+        "timezone": "Asia/Kolkata",
+        "sourceType": "OFFICIAL_IPL",
+        "sourceUrl": "https://documents.iplt20.com/bcci/documents/1773233174530_TATA%20IPL%20Schedule%202026_Part%201.pdf"
+    },
+    {
+        "id": 3010,
+        "name": "Rajiv Gandhi International Stadium",
+        "city": "Hyderabad",
+        "country": "India",
+        "timezone": "Asia/Kolkata",
+        "sourceType": "OFFICIAL_IPL",
+        "sourceUrl": "https://documents.iplt20.com/bcci/documents/1773233174530_TATA%20IPL%20Schedule%202026_Part%201.pdf"
+    },
+    {
+        "id": 3011,
+        "name": "Sawai Mansingh Stadium",
+        "city": "Jaipur",
+        "country": "India",
+        "timezone": "Asia/Kolkata",
+        "sourceType": "OFFICIAL_IPL",
+        "sourceUrl": "https://www.iplt20.com/matches/fixtures"
+    },
+    {
+        "id": 3012,
+        "name": "Shaheed Veer Narayan Singh International Cricket Stadium",
+        "city": "Raipur",
+        "country": "India",
+        "timezone": "Asia/Kolkata",
+        "sourceType": "OFFICIAL_IPL",
+        "sourceUrl": "https://www.iplt20.com/matches/fixtures"
+    },
+    {
+        "id": 3013,
+        "name": "Himachal Pradesh Cricket Association Stadium",
+        "city": "Dharamshala",
+        "country": "India",
+        "timezone": "Asia/Kolkata",
+        "sourceType": "OFFICIAL_IPL",
+        "sourceUrl": "https://www.iplt20.com/matches/fixtures"
+    }
+]

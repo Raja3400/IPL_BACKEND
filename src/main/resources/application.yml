@@ -1,0 +1,63 @@
+spring:
+  application:
+    name: ipl-prediction-backend
+  autoconfigure:
+    exclude: org.springframework.boot.autoconfigure.security.servlet.UserDetailsServiceAutoConfiguration
+  datasource:
+    url: ${APP_DB_URL:jdbc:postgresql://localhost:5432/ipl_prediction}
+    username: ${APP_DB_USERNAME:postgres}
+    password: ${APP_DB_PASSWORD:postgres}
+    hikari:
+      maximum-pool-size: ${APP_DB_MAX_POOL_SIZE:5}
+      minimum-idle: ${APP_DB_MIN_IDLE:0}
+      connection-timeout: ${APP_DB_CONNECTION_TIMEOUT_MS:10000}
+      idle-timeout: ${APP_DB_IDLE_TIMEOUT_MS:60000}
+      max-lifetime: ${APP_DB_MAX_LIFETIME_MS:300000}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        format_sql: true
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+  data:
+    redis:
+      host: ${APP_REDIS_HOST:localhost}
+      port: ${APP_REDIS_PORT:6379}
+      password: ${APP_REDIS_PASSWORD:}
+
+server:
+  port: ${PORT:${APP_SERVER_PORT:8080}}
+
+app:
+  cors:
+    allowed-origins: ${APP_ALLOWED_ORIGINS:http://localhost:5173,http://localhost:5174}
+  auth:
+    jwt:
+      secret: ${APP_JWT_SECRET:change-this-jwt-secret-before-production-change-this-jwt-secret}
+      expiration-minutes: ${APP_JWT_EXPIRATION_MINUTES:1440}
+    otp:
+      ttl-minutes: ${APP_OTP_TTL_MINUTES:5}
+      demo-otp-enabled: ${APP_DEMO_OTP_ENABLED:true}
+      store-type: ${APP_OTP_STORE_TYPE:in-memory}
+  admin:
+    basic-auth:
+      username: ${ADMIN_BASIC_AUTH_USERNAME:admin}
+      password: ${ADMIN_BASIC_AUTH_PASSWORD:change-me}
+
+firebase:
+  project-id: ${FIREBASE_PROJECT_ID:}
+  service-account-path: ${FIREBASE_SERVICE_ACCOUNT_PATH:}
+  service-account-json-base64: ${FIREBASE_SERVICE_ACCOUNT_JSON_BASE64:}
+
+ipl:
+  import:
+    base-path: ${IPL_IMPORT_BASE_PATH:seed/ipl2026}
+
+logging:
+  level:
+    root: ${APP_LOG_LEVEL:INFO}
+    org.flywaydb: INFO

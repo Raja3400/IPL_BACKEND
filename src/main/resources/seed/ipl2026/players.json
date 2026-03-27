@@ -1,0 +1,1559 @@
+[
+    {
+        "id":  2001,
+        "fullName":  "Anshul Kamboj",
+        "teamId":  2,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2002,
+        "fullName":  "Gurjapneet Singh",
+        "teamId":  2,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2003,
+        "fullName":  "Jamie Overton",
+        "teamId":  2,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2004,
+        "fullName":  "MS Dhoni",
+        "teamId":  2,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2005,
+        "fullName":  "Mukesh Choudhary",
+        "teamId":  2,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2006,
+        "fullName":  "Nathan Ellis",
+        "teamId":  2,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2007,
+        "fullName":  "Noor Ahmad",
+        "teamId":  2,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2008,
+        "fullName":  "Ramakrishna Ghosh",
+        "teamId":  2,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2009,
+        "fullName":  "Sanju Samson",
+        "teamId":  2,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2010,
+        "fullName":  "Ruturaj Gaikwad",
+        "teamId":  2,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2011,
+        "fullName":  "Shivam Dube",
+        "teamId":  2,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2012,
+        "fullName":  "Shreyas Gopal",
+        "teamId":  2,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2013,
+        "fullName":  "Syed Khaleel Ahmed",
+        "teamId":  2,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2014,
+        "fullName":  "Ayush Mhatre",
+        "teamId":  2,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2015,
+        "fullName":  "Dewald Brevis",
+        "teamId":  2,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2016,
+        "fullName":  "Urvil Patel",
+        "teamId":  2,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2101,
+        "fullName":  "Abhishek Porel",
+        "teamId":  7,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2102,
+        "fullName":  "Ajay Mandal",
+        "teamId":  7,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2103,
+        "fullName":  "Ashutosh Sharma",
+        "teamId":  7,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2104,
+        "fullName":  "Axar Patel",
+        "teamId":  7,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2105,
+        "fullName":  "Dushmantha Chameera",
+        "teamId":  7,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2106,
+        "fullName":  "Karun Nair",
+        "teamId":  7,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2107,
+        "fullName":  "KL Rahul",
+        "teamId":  7,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2108,
+        "fullName":  "Kuldeep Yadav",
+        "teamId":  7,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2109,
+        "fullName":  "Madhav Tiwari",
+        "teamId":  7,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2110,
+        "fullName":  "Mitchell Starc",
+        "teamId":  7,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2111,
+        "fullName":  "Mukesh Kumar",
+        "teamId":  7,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2112,
+        "fullName":  "Nitish Rana",
+        "teamId":  7,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2113,
+        "fullName":  "Sameer Rizvi",
+        "teamId":  7,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2114,
+        "fullName":  "T. Natarajan",
+        "teamId":  7,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2115,
+        "fullName":  "Tripurana Vijay",
+        "teamId":  7,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2116,
+        "fullName":  "Tristan Stubbs",
+        "teamId":  7,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2117,
+        "fullName":  "Vipraj Nigam",
+        "teamId":  7,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2201,
+        "fullName":  "Anuj Rawat",
+        "teamId":  9,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2202,
+        "fullName":  "Glenn Phillips",
+        "teamId":  9,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2203,
+        "fullName":  "Gurnoor Singh Brar",
+        "teamId":  9,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2204,
+        "fullName":  "Ishant Sharma",
+        "teamId":  9,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2205,
+        "fullName":  "Jayant Yadav",
+        "teamId":  9,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2206,
+        "fullName":  "Jos Buttler",
+        "teamId":  9,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2207,
+        "fullName":  "Kagiso Rabada",
+        "teamId":  9,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2208,
+        "fullName":  "Kumar Kushagra",
+        "teamId":  9,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2209,
+        "fullName":  "Manav Suthar",
+        "teamId":  9,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2210,
+        "fullName":  "Mohammad Siraj",
+        "teamId":  9,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2211,
+        "fullName":  "Mohd. Arshad Khan",
+        "teamId":  9,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2212,
+        "fullName":  "Nishant Sindhu",
+        "teamId":  9,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2213,
+        "fullName":  "Prasidh Krishna",
+        "teamId":  9,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2214,
+        "fullName":  "R. Sai Kishore",
+        "teamId":  9,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2215,
+        "fullName":  "Rahul Tewatia",
+        "teamId":  9,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2216,
+        "fullName":  "Rashid Khan",
+        "teamId":  9,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2217,
+        "fullName":  "Sai Sudharsan",
+        "teamId":  9,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2218,
+        "fullName":  "Shahrukh Khan",
+        "teamId":  9,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2219,
+        "fullName":  "Shubman Gill",
+        "teamId":  9,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2220,
+        "fullName":  "Washington Sundar",
+        "teamId":  9,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2301,
+        "fullName":  "Ajinkya Rahane",
+        "teamId":  4,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2302,
+        "fullName":  "Angkrish Raghuvanshi",
+        "teamId":  4,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2303,
+        "fullName":  "Anukul Roy",
+        "teamId":  4,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2304,
+        "fullName":  "Harshit Rana",
+        "teamId":  4,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2305,
+        "fullName":  "Manish Pandey",
+        "teamId":  4,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2306,
+        "fullName":  "Ramandeep Singh",
+        "teamId":  4,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2307,
+        "fullName":  "Rinku Singh",
+        "teamId":  4,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2308,
+        "fullName":  "Rovman Powell",
+        "teamId":  4,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2309,
+        "fullName":  "Sunil Narine",
+        "teamId":  4,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2310,
+        "fullName":  "Umran Malik",
+        "teamId":  4,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2311,
+        "fullName":  "Vaibhav Arora",
+        "teamId":  4,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2312,
+        "fullName":  "Varun Chakaravarthy",
+        "teamId":  4,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2401,
+        "fullName":  "Abdul Samad",
+        "teamId":  10,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2402,
+        "fullName":  "Aiden Markram",
+        "teamId":  10,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2403,
+        "fullName":  "Akash Singh",
+        "teamId":  10,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2404,
+        "fullName":  "Arjun Tendulkar",
+        "teamId":  10,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2405,
+        "fullName":  "Arshin Kulkarni",
+        "teamId":  10,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2406,
+        "fullName":  "Avesh Khan",
+        "teamId":  10,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2407,
+        "fullName":  "Ayush Badoni",
+        "teamId":  10,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2408,
+        "fullName":  "Digvesh Rathi",
+        "teamId":  10,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2409,
+        "fullName":  "Himmat Singh",
+        "teamId":  10,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2410,
+        "fullName":  "Manimaran Siddharth",
+        "teamId":  10,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2411,
+        "fullName":  "Matthew Breetzke",
+        "teamId":  10,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2412,
+        "fullName":  "Mayank Yadav",
+        "teamId":  10,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2413,
+        "fullName":  "Md Shami",
+        "teamId":  10,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2414,
+        "fullName":  "Mitchell Marsh",
+        "teamId":  10,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2415,
+        "fullName":  "Mohsin Khan",
+        "teamId":  10,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2416,
+        "fullName":  "Nicholas Pooran",
+        "teamId":  10,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2417,
+        "fullName":  "Prince Yadav",
+        "teamId":  10,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2418,
+        "fullName":  "Rishabh Pant",
+        "teamId":  10,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2419,
+        "fullName":  "Shahbaz Ahmed",
+        "teamId":  10,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2501,
+        "fullName":  "Allah Ghazanfar",
+        "teamId":  1,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2502,
+        "fullName":  "Ashwani Kumar",
+        "teamId":  1,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2503,
+        "fullName":  "Corbin Bosch",
+        "teamId":  1,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2504,
+        "fullName":  "Deepak Chahar",
+        "teamId":  1,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2505,
+        "fullName":  "Hardik Pandya",
+        "teamId":  1,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2506,
+        "fullName":  "Jasprit Bumrah",
+        "teamId":  1,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2507,
+        "fullName":  "Mayank Markande",
+        "teamId":  1,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2508,
+        "fullName":  "Mitchell Santner",
+        "teamId":  1,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2509,
+        "fullName":  "Naman Dhir",
+        "teamId":  1,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2510,
+        "fullName":  "Raghu Sharma",
+        "teamId":  1,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2511,
+        "fullName":  "Raj Angad Bawa",
+        "teamId":  1,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2512,
+        "fullName":  "Robin Minz",
+        "teamId":  1,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2513,
+        "fullName":  "Rohit Sharma",
+        "teamId":  1,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2514,
+        "fullName":  "Ryan Rickelton",
+        "teamId":  1,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2515,
+        "fullName":  "Shardul Thakur",
+        "teamId":  1,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2516,
+        "fullName":  "Sherfane Rutherford",
+        "teamId":  1,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2517,
+        "fullName":  "Suryakumar Yadav",
+        "teamId":  1,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2518,
+        "fullName":  "Tilak Verma",
+        "teamId":  1,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2519,
+        "fullName":  "Trent Boult",
+        "teamId":  1,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2520,
+        "fullName":  "Will Jacks",
+        "teamId":  1,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2601,
+        "fullName":  "Arshdeep Singh",
+        "teamId":  8,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2602,
+        "fullName":  "Azmatullah Omarzai",
+        "teamId":  8,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2603,
+        "fullName":  "Harnoor Pannu",
+        "teamId":  8,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2604,
+        "fullName":  "Harpreet Brar",
+        "teamId":  8,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2605,
+        "fullName":  "Lockie Ferguson",
+        "teamId":  8,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2606,
+        "fullName":  "Marco Jansen",
+        "teamId":  8,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2607,
+        "fullName":  "Marcus Stoinis",
+        "teamId":  8,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2608,
+        "fullName":  "Mitch Owen",
+        "teamId":  8,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2609,
+        "fullName":  "Musheer Khan",
+        "teamId":  8,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2610,
+        "fullName":  "Nehal Wadhera",
+        "teamId":  8,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2611,
+        "fullName":  "Prabhsimran Singh",
+        "teamId":  8,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2612,
+        "fullName":  "Priyansh Arya",
+        "teamId":  8,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2613,
+        "fullName":  "Pyla Avinash",
+        "teamId":  8,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2614,
+        "fullName":  "Shashank Singh",
+        "teamId":  8,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2615,
+        "fullName":  "Shreyas Iyer",
+        "teamId":  8,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2616,
+        "fullName":  "Suryansh Shedge",
+        "teamId":  8,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2617,
+        "fullName":  "Vishnu Vinod",
+        "teamId":  8,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2618,
+        "fullName":  "Vyshak Vijaykumar",
+        "teamId":  8,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2619,
+        "fullName":  "Xavier Bartlett",
+        "teamId":  8,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2620,
+        "fullName":  "Yash Thakur",
+        "teamId":  8,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2621,
+        "fullName":  "Yuzvendra Chahal",
+        "teamId":  8,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2701,
+        "fullName":  "Dhruv Jurel",
+        "teamId":  5,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2702,
+        "fullName":  "Donovan Ferreira",
+        "teamId":  5,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2703,
+        "fullName":  "Jofra Archer",
+        "teamId":  5,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2704,
+        "fullName":  "Kwena Maphaka",
+        "teamId":  5,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2705,
+        "fullName":  "Lhuan-Dre Pretorius",
+        "teamId":  5,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2706,
+        "fullName":  "Nandre Burger",
+        "teamId":  5,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2707,
+        "fullName":  "Ravindra Jadeja",
+        "teamId":  5,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2708,
+        "fullName":  "Riyan Parag",
+        "teamId":  5,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2709,
+        "fullName":  "Sam Curran",
+        "teamId":  5,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2710,
+        "fullName":  "Sandeep Sharma",
+        "teamId":  5,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2711,
+        "fullName":  "Shimron Hetmyer",
+        "teamId":  5,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2712,
+        "fullName":  "Shubham Dubey",
+        "teamId":  5,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2713,
+        "fullName":  "Tushar Deshpande",
+        "teamId":  5,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2714,
+        "fullName":  "Vaibhav Suryavanshi",
+        "teamId":  5,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2715,
+        "fullName":  "Yashasvi Jaiswal",
+        "teamId":  5,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2716,
+        "fullName":  "Yudhvir Charak",
+        "teamId":  5,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2801,
+        "fullName":  "Abhinandan Singh",
+        "teamId":  3,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2802,
+        "fullName":  "Bhuvneshwar Kumar",
+        "teamId":  3,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2803,
+        "fullName":  "Devdutt Padikkal",
+        "teamId":  3,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2804,
+        "fullName":  "Jacob Bethell",
+        "teamId":  3,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2805,
+        "fullName":  "Jitesh Sharma",
+        "teamId":  3,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2806,
+        "fullName":  "Josh Hazlewood",
+        "teamId":  3,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2807,
+        "fullName":  "Krunal Pandya",
+        "teamId":  3,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2808,
+        "fullName":  "Nuwan Thushara",
+        "teamId":  3,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2809,
+        "fullName":  "Phil Salt",
+        "teamId":  3,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2810,
+        "fullName":  "Rajat Patidar",
+        "teamId":  3,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2811,
+        "fullName":  "Rasikh Dar",
+        "teamId":  3,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2812,
+        "fullName":  "Romario Shepherd",
+        "teamId":  3,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2813,
+        "fullName":  "Suyash Sharma",
+        "teamId":  3,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2814,
+        "fullName":  "Swapnil Singh",
+        "teamId":  3,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2815,
+        "fullName":  "Tim David",
+        "teamId":  3,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2816,
+        "fullName":  "Virat Kohli",
+        "teamId":  3,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2817,
+        "fullName":  "Yash Dayal",
+        "teamId":  3,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2901,
+        "fullName":  "Abhishek Sharma",
+        "teamId":  6,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2902,
+        "fullName":  "Aniket Verma",
+        "teamId":  6,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2903,
+        "fullName":  "Brydon Carse",
+        "teamId":  6,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2904,
+        "fullName":  "Eshan Malinga",
+        "teamId":  6,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2905,
+        "fullName":  "Harsh Dubey",
+        "teamId":  6,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2906,
+        "fullName":  "Harshal Patel",
+        "teamId":  6,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2907,
+        "fullName":  "Heinrich Klaasen",
+        "teamId":  6,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2908,
+        "fullName":  "Ishan Kishan",
+        "teamId":  6,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2909,
+        "fullName":  "Jaydev Unadkat",
+        "teamId":  6,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2910,
+        "fullName":  "Kamindu Mendis",
+        "teamId":  6,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2911,
+        "fullName":  "Nitish Kumar Reddy",
+        "teamId":  6,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2912,
+        "fullName":  "Pat Cummins",
+        "teamId":  6,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2913,
+        "fullName":  "Smaran Ravichandaran",
+        "teamId":  6,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2914,
+        "fullName":  "Travis Head",
+        "teamId":  6,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    },
+    {
+        "id":  2915,
+        "fullName":  "Zeeshan Ansari",
+        "teamId":  6,
+        "role":  null,
+        "active":  true,
+        "sourceType":  "OFFICIAL_IPL",
+        "sourceUrl":  "https://documents.iplt20.com/bcci/documents/1763209725967_TATA%20IPL%202026%20-%20Playing%20Squad%20-%2015.11.2025%20%281%29.pdf"
+    }
+]
