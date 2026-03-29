@@ -3,16 +3,19 @@ package com.ipl.prediction.dataimport;
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.ipl.prediction.dataimport.OfficialIplSeedRecords.MatchSeed;
 import com.ipl.prediction.dataimport.OfficialIplSeedRecords.MatchSquadSeed;
-import com.ipl.prediction.dataimport.OfficialIplSeedRecords.PlayerSeed;
 import com.ipl.prediction.dataimport.OfficialIplSeedRecords.TeamSeed;
 import com.ipl.prediction.dataimport.OfficialIplSeedRecords.TournamentSeed;
 import com.ipl.prediction.dataimport.OfficialIplSeedRecords.VenueSeed;
 import com.ipl.prediction.dataimport.dto.ImportSummaryDto;
+import com.ipl.prediction.dataimport.dto.MatchSquadRegenerationSummaryDto;
 import com.ipl.prediction.dataimport.dto.OfficialIplFullImportResponseDto;
+import com.ipl.prediction.dataimport.dto.PlayerRefreshSummaryDto;
 import com.ipl.prediction.match.Match;
 import com.ipl.prediction.match.MatchRepository;
 import com.ipl.prediction.match.MatchSquad;
 import com.ipl.prediction.match.MatchSquadRepository;
+import com.ipl.prediction.match.MatchStatus;
+import com.ipl.prediction.match.MatchStatusResolver;
 import com.ipl.prediction.match.Player;
 import com.ipl.prediction.match.PlayerRepository;
 import com.ipl.prediction.match.Team;
@@ -28,9 +31,9 @@ import org.springframework.transaction.annotation.Transactional;
 
 import java.sql.Timestamp;
 import java.util.ArrayList;
-import java.util.Collections;
 import java.util.HashMap;
 import java.util.HashSet;
+import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
@@ -48,7 +51,9 @@ public class OfficialIplImportService {
     private final MatchSquadRepository matchSquadRepository;
     private final JdbcTemplate jdbcTemplate;
     private final SequenceAlignmentService sequenceAlignmentService;
-    private final PlayerRolePatchService playerRolePatchService;
+    private final MatchStatusResolver matchStatusResolver;
+    private final OfficialIplPlayerRefreshService officialIplPlayerRefreshService;
+    private final UpcomingMatchSquadRegenerationService upcomingMatchSquadRegenerationService;
 
     public OfficialIplImportService(
             SeedLoader seedLoader,
@@ -60,7 +65,9 @@ public class OfficialIplImportService {
             MatchSquadRepository matchSquadRepository,
             JdbcTemplate jdbcTemplate,
             SequenceAlignmentService sequenceAlignmentService,
-            PlayerRolePatchService playerRolePatchService
+            MatchStatusResolver matchStatusResolver,
+            OfficialIplPlayerRefreshService officialIplPlayerRefreshService,
+            UpcomingMatchSquadRegenerationService upcomingMatchSquadRegenerationService
     ) {
         this.seedLoader = seedLoader;
         this.tournamentRepository = tournamentRepository;
@@ -71,7 +78,9 @@ public class OfficialIplImportService {
         this.matchSquadRepository = matchSquadRepository;
         this.jdbcTemplate = jdbcTemplate;
         this.sequenceAlignmentService = sequenceAlignmentService;
-        this.playerRolePatchService = playerRolePatchService;
+        this.matchStatusResolver = matchStatusResolver;
+        this.officialIplPlayerRefreshService = officialIplPlayerRefreshService;
+        this.upcomingMatchSquadRegenerationService = upcomingMatchSquadRegenerationService;
     }
 
     @Transactional
@@ -80,7 +89,6 @@ public class OfficialIplImportService {
         ImportSummaryDto teams = importTeams();
         ImportSummaryDto venues = importVenues();
         ImportSummaryDto players = importPlayers();
-        playerRolePatchService.applyRoleOverrides();
         ImportSummaryDto matches = importMatches();
         ImportSummaryDto squads = importMatchSquads();
         return new OfficialIplFullImportResponseDto(tournament, teams, venues, players, matches, squads);
@@ -188,44 +196,20 @@ public class OfficialIplImportService {
 
     @Transactional
     public ImportSummaryDto importPlayers() {
-        List<PlayerSeed> seeds = seedLoader.load("players.json", new TypeReference<List<PlayerSeed>>() {});
-        Map<Long, Player> existingById = mapById(playerRepository.findAllById(extractIds(seeds, PlayerSeed::id)));
-        Map<Long, Team> teamsById = mapById(teamRepository.findAllById(extractIds(seeds, PlayerSeed::teamId)));
-        List<Object[]> inserts = new ArrayList<>();
-        List<Player> updates = new ArrayList<>();
-        List<Long> ids = new ArrayList<>();
-
-        for (PlayerSeed seed : seeds) {
-            Team team = teamsById.get(seed.teamId());
-            if (team == null) {
-                throw new IllegalStateException("Team not found for player import: " + seed.teamId());
-            }
-
-            Player existing = existingById.get(seed.id());
-            if (existing == null) {
-                inserts.add(new Object[]{seed.id(), seed.fullName(), team.getId(), seed.role() == null ? null : seed.role().name(), seed.active(), null});
-            } else {
-                existing.updateProfile(seed.fullName(), team, seed.role(), seed.active(), null);
-                updates.add(existing);
-            }
-            ids.add(seed.id());
-        }
-
-        if (!inserts.isEmpty()) {
-            jdbcTemplate.batchUpdate(
-                    """
-                    INSERT INTO players (id, full_name, team_id, role, active, external_player_id)
-                    VALUES (?, ?, ?, ?, ?, ?)
-                    """,
-                    inserts
-            );
-            sequenceAlignmentService.alignTables("players");
-        }
-        if (!updates.isEmpty()) {
-            playerRepository.saveAll(updates);
-        }
-
-        return new ImportSummaryDto("players", seeds.size(), inserts.size(), updates.size(), 0, "Player import completed", ids);
+        PlayerRefreshSummaryDto summary = officialIplPlayerRefreshService.refreshPlayers();
+        int skipped = summary.ambiguousNames().size();
+        String message = summary.invalidRoleEntries().isEmpty()
+                ? "Player refresh completed"
+                : "Player refresh completed with invalid role override entries skipped";
+        return new ImportSummaryDto(
+                "players",
+                summary.fetched(),
+                summary.inserted(),
+                summary.updated(),
+                skipped,
+                message,
+                summary.affectedPlayerIds()
+        );
     }
 
     @Transactional
@@ -290,39 +274,64 @@ public class OfficialIplImportService {
     @Transactional
     public ImportSummaryDto importMatchSquads() {
         List<MatchSquadSeed> seeds = seedLoader.load("match_squads.json", new TypeReference<List<MatchSquadSeed>>() {});
-        Set<Long> seedIds = extractIds(seeds, MatchSquadSeed::id);
+        MatchSquadBackfillResult backfillResult = backfillLockedMatchSquads(seeds);
+        MatchSquadRegenerationSummaryDto regenerationSummary = upcomingMatchSquadRegenerationService.regenerateUpcomingMatchSquads();
+
+        Set<Long> processedMatchIds = new LinkedHashSet<>(backfillResult.processedMatchIds());
+        processedMatchIds.addAll(regenerationSummary.processedMatchIds());
+
+        return new ImportSummaryDto(
+                "match-squads",
+                seeds.size(),
+                backfillResult.inserted() + regenerationSummary.inserted(),
+                regenerationSummary.updated(),
+                0,
+                "Locked match squads backfilled and upcoming match squads regenerated",
+                new ArrayList<>(processedMatchIds)
+        );
+    }
+
+    private MatchSquadBackfillResult backfillLockedMatchSquads(List<MatchSquadSeed> seeds) {
         Set<Long> matchIds = extractIds(seeds, MatchSquadSeed::matchId);
-        deleteStaleMatchSquads(matchIds, seedIds);
-        Map<Long, MatchSquad> existingById = mapById(matchSquadRepository.findAllById(seedIds));
+        Set<Long> teamIds = extractIds(seeds, MatchSquadSeed::teamId);
+        Set<Long> playerIds = extractIds(seeds, MatchSquadSeed::playerId);
+
         Map<Long, Match> matchesById = mapById(matchRepository.findAllById(matchIds));
-        Map<Long, Team> teamsById = mapById(teamRepository.findAllById(extractIds(seeds, MatchSquadSeed::teamId)));
-        Map<Long, Player> playersById = mapById(playerRepository.findAllById(extractIds(seeds, MatchSquadSeed::playerId)));
+        Map<Long, Team> teamsById = mapById(teamRepository.findAllById(teamIds));
+        Map<Long, Player> playersById = mapById(playerRepository.findAllById(playerIds));
+        Set<Long> existingIds = new HashSet<>();
+        for (MatchSquad squad : matchSquadRepository.findAllById(extractIds(seeds, MatchSquadSeed::id))) {
+            existingIds.add(squad.getId());
+        }
+
         List<Object[]> inserts = new ArrayList<>();
-        List<MatchSquad> updates = new ArrayList<>();
-        List<Long> ids = new ArrayList<>();
+        Set<Long> processedMatchIds = new LinkedHashSet<>();
 
         for (MatchSquadSeed seed : seeds) {
             Match match = matchesById.get(seed.matchId());
             Team team = teamsById.get(seed.teamId());
             Player player = playersById.get(seed.playerId());
             if (match == null) {
-                throw new IllegalStateException("Match not found for squad import: " + seed.matchId());
+                throw new IllegalStateException("Match not found for squad backfill: " + seed.matchId());
             }
             if (team == null) {
-                throw new IllegalStateException("Team not found for squad import: " + seed.teamId());
+                throw new IllegalStateException("Team not found for squad backfill: " + seed.teamId());
             }
             if (player == null) {
-                throw new IllegalStateException("Player not found for squad import: " + seed.playerId());
+                continue;
             }
-
-            MatchSquad existing = existingById.get(seed.id());
-            if (existing == null) {
-                inserts.add(new Object[]{seed.id(), match.getId(), team.getId(), player.getId(), seed.isPlayingXi()});
-            } else {
-                existing.updateDetails(match, team, player, seed.isPlayingXi());
-                updates.add(existing);
+            if (matchStatusResolver.resolve(match) == MatchStatus.UPCOMING) {
+                continue;
             }
-            ids.add(seed.id());
+            processedMatchIds.add(match.getId());
+            if (matchSquadRepository.findByMatchIdAndTeamIdAndPlayerId(match.getId(), team.getId(), player.getId()).isPresent()) {
+                continue;
+            }
+            if (existingIds.contains(seed.id())) {
+                continue;
+            }
+            inserts.add(new Object[]{seed.id(), match.getId(), team.getId(), player.getId(), seed.isPlayingXi()});
+            existingIds.add(seed.id());
         }
 
         if (!inserts.isEmpty()) {
@@ -335,30 +344,10 @@ public class OfficialIplImportService {
             );
             sequenceAlignmentService.alignTables("match_squads");
         }
-        if (!updates.isEmpty()) {
-            matchSquadRepository.saveAll(updates);
-        }
 
-        return new ImportSummaryDto("match-squads", seeds.size(), inserts.size(), updates.size(), 0, "Match squad import completed", ids);
+        return new MatchSquadBackfillResult(inserts.size(), new ArrayList<>(processedMatchIds));
     }
 
-    private void deleteStaleMatchSquads(Set<Long> matchIds, Set<Long> seedIds) {
-        if (matchIds.isEmpty()) {
-            return;
-        }
-
-        StringBuilder sql = new StringBuilder("DELETE FROM match_squads WHERE match_id IN (");
-        sql.append(String.join(", ", Collections.nCopies(matchIds.size(), "?"))).append(")");
-
-        List<Object> params = new ArrayList<>(matchIds);
-        if (!seedIds.isEmpty()) {
-            sql.append(" AND id NOT IN (");
-            sql.append(String.join(", ", Collections.nCopies(seedIds.size(), "?"))).append(")");
-            params.addAll(seedIds);
-        }
-
-        jdbcTemplate.update(sql.toString(), params.toArray());
-    }
     private <T> Set<Long> extractIds(List<T> items, Function<T, Long> extractor) {
         Set<Long> ids = new HashSet<>();
         for (T item : items) {
@@ -405,5 +394,8 @@ public class OfficialIplImportService {
             return squad.getId();
         }
         throw new IllegalArgumentException("Unsupported entity type for id extraction: " + item.getClass().getName());
+    }
+
+    private record MatchSquadBackfillResult(int inserted, List<Long> processedMatchIds) {
     }
 }
