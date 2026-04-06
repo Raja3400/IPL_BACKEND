@@ -17,6 +17,7 @@ public record MatchResultResponseDto(
         MatchPlayerDto mostFoursPlayer,
         MatchPlayerDto mostCatchesPlayer,
         MatchPlayerDto manOfMatchPlayer,
+        MatchPlayerDto bestEconomyBowlerPlayer,
         MatchPlayerDto longestSixPlayer,
         MatchPlayerDto bestStrikerPlayer,
         Integer actualTeam1Score,

@@ -12,6 +12,7 @@ public record PredictionSelectionDetailDto(
         MatchPlayerDto mostFoursPlayer,
         MatchPlayerDto mostCatchesPlayer,
         MatchPlayerDto manOfMatchPlayer,
+        MatchPlayerDto bestEconomyBowlerPlayer,
         MatchPlayerDto longestSixPlayer,
         MatchPlayerDto bestStrikerPlayer,
         Integer team1Score,

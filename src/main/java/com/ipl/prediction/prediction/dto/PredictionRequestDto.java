@@ -14,7 +14,6 @@ public record PredictionRequestDto(
         @Positive(message = "predictedWinnerTeamId must be positive")
         Long predictedWinnerTeamId,
 
-        @NotNull(message = "predictedTossWinnerTeamId is required")
         @Positive(message = "predictedTossWinnerTeamId must be positive")
         Long predictedTossWinnerTeamId,
 
@@ -42,7 +41,9 @@ public record PredictionRequestDto(
         @Positive(message = "manOfMatchPlayerId must be positive")
         Long manOfMatchPlayerId,
 
-        @NotNull(message = "longestSixPlayerId is required")
+        @Positive(message = "bestEconomyBowlerPlayerId must be positive")
+        Long bestEconomyBowlerPlayerId,
+
         @Positive(message = "longestSixPlayerId must be positive")
         Long longestSixPlayerId,
 

@@ -90,7 +90,7 @@ public class MatchResultService {
         Player mostFoursPlayer = validateMatchPlayer(match.getId(), request.mostFoursPlayerId(), "mostFoursPlayerId");
         Player mostCatchesPlayer = validateMatchPlayer(match.getId(), request.mostCatchesPlayerId(), "mostCatchesPlayerId");
         Player manOfMatchPlayer = validateMatchPlayer(match.getId(), request.manOfMatchPlayerId(), "manOfMatchPlayerId");
-        Player longestSixPlayer = validateMatchPlayer(match.getId(), request.longestSixPlayerId(), "longestSixPlayerId");
+        Player bestEconomyBowlerPlayer = validateMatchPlayer(match.getId(), resolveBestEconomyBowlerPlayerId(request), "bestEconomyBowlerPlayerId");
         Player bestStrikerPlayer = validateMatchPlayer(match.getId(), request.bestStrikerPlayerId(), "bestStrikerPlayerId");
 
         matchResult.applyResult(
@@ -102,12 +102,18 @@ public class MatchResultService {
                 mostFoursPlayer,
                 mostCatchesPlayer,
                 manOfMatchPlayer,
-                longestSixPlayer,
+                bestEconomyBowlerPlayer,
                 bestStrikerPlayer,
                 request.actualTeam1Score(),
                 request.actualTeam2Score(),
                 request.resultStatus()
         );
+    }
+
+    private Long resolveBestEconomyBowlerPlayerId(MatchResultRequestDto request) {
+        return request.bestEconomyBowlerPlayerId() != null
+                ? request.bestEconomyBowlerPlayerId()
+                : request.longestSixPlayerId();
     }
 
     private void validateStatusPayload(MatchResultRequestDto request) {
@@ -120,7 +126,7 @@ public class MatchResultService {
             requireField(request.mostFoursPlayerId(), "mostFoursPlayerId");
             requireField(request.mostCatchesPlayerId(), "mostCatchesPlayerId");
             requireField(request.manOfMatchPlayerId(), "manOfMatchPlayerId");
-            requireField(request.longestSixPlayerId(), "longestSixPlayerId");
+            requireField(resolveBestEconomyBowlerPlayerId(request), "bestEconomyBowlerPlayerId");
             requireField(request.bestStrikerPlayerId(), "bestStrikerPlayerId");
             requireField(request.actualTeam1Score(), "actualTeam1Score");
             requireField(request.actualTeam2Score(), "actualTeam2Score");
@@ -172,6 +178,7 @@ public class MatchResultService {
 
     MatchResultResponseDto toResponse(MatchResult matchResult) {
         Match match = matchResult.getMatch();
+        MatchPlayerDto bestEconomyBowler = toPlayerSummary(matchResult.getBestEconomyBowlerPlayer());
         return new MatchResultResponseDto(
                 matchResult.getId(),
                 match.getId(),
@@ -184,7 +191,8 @@ public class MatchResultService {
                 toPlayerSummary(matchResult.getMostFoursPlayer()),
                 toPlayerSummary(matchResult.getMostCatchesPlayer()),
                 toPlayerSummary(matchResult.getManOfMatchPlayer()),
-                toPlayerSummary(matchResult.getLongestSixPlayer()),
+                bestEconomyBowler,
+                bestEconomyBowler,
                 toPlayerSummary(matchResult.getBestStrikerPlayer()),
                 matchResult.getActualTeam1Score(),
                 matchResult.getActualTeam2Score(),

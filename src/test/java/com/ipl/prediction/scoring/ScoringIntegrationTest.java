@@ -63,6 +63,11 @@ class ScoringIntegrationTest {
         jdbcTemplate.update("UPDATE matches SET status = 'COMPLETED' WHERE id IN (6, 7)");
         jdbcTemplate.update("UPDATE matches SET status = 'LIVE' WHERE id = 8");
         jdbcTemplate.update("UPDATE matches SET status = 'ABANDONED' WHERE id = 9");
+        jdbcTemplate.update("UPDATE matches SET match_start_time = TIMESTAMP '2026-03-20 17:00:00', timezone = 'Asia/Kolkata' WHERE id = 1");
+        jdbcTemplate.update("UPDATE matches SET match_start_time = TIMESTAMP '2026-03-20 18:30:00', timezone = 'Asia/Kolkata' WHERE id = 2");
+        jdbcTemplate.update("UPDATE matches SET match_start_time = TIMESTAMP '2026-03-21 18:00:00', timezone = 'Asia/Kolkata' WHERE id = 3");
+        jdbcTemplate.update("UPDATE matches SET match_start_time = TIMESTAMP '2026-03-22 14:00:00', timezone = 'Asia/Kolkata' WHERE id = 4");
+        jdbcTemplate.update("UPDATE matches SET match_start_time = TIMESTAMP '2026-03-22 18:00:00', timezone = 'Asia/Kolkata' WHERE id = 5");
     }
 
     @Test
@@ -327,6 +332,7 @@ class ScoringIntegrationTest {
         payload.put("mostFoursPlayerId", mostFoursPlayerId);
         payload.put("mostCatchesPlayerId", mostCatchesPlayerId);
         payload.put("manOfMatchPlayerId", manOfMatchPlayerId);
+        payload.put("bestEconomyBowlerPlayerId", longestSixPlayerId);
         payload.put("longestSixPlayerId", longestSixPlayerId);
         payload.put("bestStrikerPlayerId", bestStrikerPlayerId);
         payload.put("predictedTeam1Score", predictedTeam1Score);
@@ -360,6 +366,7 @@ class ScoringIntegrationTest {
         payload.put("mostFoursPlayerId", mostFoursPlayerId);
         payload.put("mostCatchesPlayerId", mostCatchesPlayerId);
         payload.put("manOfMatchPlayerId", manOfMatchPlayerId);
+        payload.put("bestEconomyBowlerPlayerId", longestSixPlayerId);
         payload.put("longestSixPlayerId", longestSixPlayerId);
         payload.put("bestStrikerPlayerId", bestStrikerPlayerId);
         payload.put("actualTeam1Score", actualTeam1Score);
@@ -368,3 +375,5 @@ class ScoringIntegrationTest {
         return objectMapper.writeValueAsString(payload);
     }
 }
+
+

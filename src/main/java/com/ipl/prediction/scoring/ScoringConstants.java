@@ -13,7 +13,8 @@ public final class ScoringConstants {
     public static final int MOST_FOURS_POINTS = 10;
     public static final int MOST_CATCHES_POINTS = 10;
     public static final int MAN_OF_THE_MATCH_POINTS = 10;
-    public static final int LONGEST_SIX_POINTS = 5;
+    public static final int BEST_ECONOMY_BOWLER_POINTS = 5;
+    public static final int LONGEST_SIX_POINTS = BEST_ECONOMY_BOWLER_POINTS;
     public static final int BEST_STRIKER_POINTS = 10;
 
     public static final int SCORE_EXACT_POINTS = 25;

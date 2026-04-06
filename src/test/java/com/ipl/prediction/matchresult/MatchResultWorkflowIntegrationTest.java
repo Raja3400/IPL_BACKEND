@@ -214,6 +214,7 @@ class MatchResultWorkflowIntegrationTest {
         payload.put("mostFoursPlayerId", mostFoursPlayerId);
         payload.put("mostCatchesPlayerId", mostCatchesPlayerId);
         payload.put("manOfMatchPlayerId", manOfMatchPlayerId);
+        payload.put("bestEconomyBowlerPlayerId", longestSixPlayerId);
         payload.put("longestSixPlayerId", longestSixPlayerId);
         payload.put("bestStrikerPlayerId", bestStrikerPlayerId);
         payload.put("predictedTeam1Score", predictedTeam1Score);
@@ -247,6 +248,7 @@ class MatchResultWorkflowIntegrationTest {
         payload.put("mostFoursPlayerId", mostFoursPlayerId);
         payload.put("mostCatchesPlayerId", mostCatchesPlayerId);
         payload.put("manOfMatchPlayerId", manOfMatchPlayerId);
+        payload.put("bestEconomyBowlerPlayerId", longestSixPlayerId);
         payload.put("longestSixPlayerId", longestSixPlayerId);
         payload.put("bestStrikerPlayerId", bestStrikerPlayerId);
         payload.put("actualTeam1Score", actualTeam1Score);
@@ -255,3 +257,5 @@ class MatchResultWorkflowIntegrationTest {
         return objectMapper.writeValueAsString(payload);
     }
 }
+
+

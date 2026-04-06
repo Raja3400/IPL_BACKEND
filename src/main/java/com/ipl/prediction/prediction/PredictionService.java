@@ -19,6 +19,9 @@ import com.ipl.prediction.user.UserRepository;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
+import java.time.Clock;
+import java.time.Instant;
+import java.time.ZoneId;
 import java.util.List;
 
 @Service
@@ -31,6 +34,7 @@ public class PredictionService {
     private final PlayerRepository playerRepository;
     private final MatchSquadRepository matchSquadRepository;
     private final MatchStatusResolver matchStatusResolver;
+    private final Clock clock;
 
     public PredictionService(
             PredictionRepository predictionRepository,
@@ -39,7 +43,8 @@ public class PredictionService {
             TeamRepository teamRepository,
             PlayerRepository playerRepository,
             MatchSquadRepository matchSquadRepository,
-            MatchStatusResolver matchStatusResolver
+            MatchStatusResolver matchStatusResolver,
+            Clock clock
     ) {
         this.predictionRepository = predictionRepository;
         this.userRepository = userRepository;
@@ -48,6 +53,7 @@ public class PredictionService {
         this.playerRepository = playerRepository;
         this.matchSquadRepository = matchSquadRepository;
         this.matchStatusResolver = matchStatusResolver;
+        this.clock = clock;
     }
 
     @Transactional
@@ -111,8 +117,8 @@ public class PredictionService {
     }
 
     private void applyPredictionSelections(Prediction prediction, Match match, PredictionRequestDto request) {
-        Team predictedWinnerTeam = validateTeam(match, request.predictedWinnerTeamId(), "predictedWinnerTeamId");
-        Team predictedTossWinnerTeam = validateTeam(match, request.predictedTossWinnerTeamId(), "predictedTossWinnerTeamId");
+        Team predictedWinnerTeam = validateRequiredTeam(match, request.predictedWinnerTeamId(), "predictedWinnerTeamId");
+        Team predictedTossWinnerTeam = resolvePredictedTossWinnerTeam(prediction, match, request.predictedTossWinnerTeamId());
 
         Player highestRunScorerPlayer = validateMatchPlayer(match.getId(), request.highestRunScorerPlayerId(), "highestRunScorerPlayerId");
         Player highestWicketTakerPlayer = validateMatchPlayer(match.getId(), request.highestWicketTakerPlayerId(), "highestWicketTakerPlayerId");
@@ -120,7 +126,7 @@ public class PredictionService {
         Player mostFoursPlayer = validateMatchPlayer(match.getId(), request.mostFoursPlayerId(), "mostFoursPlayerId");
         Player mostCatchesPlayer = validateMatchPlayer(match.getId(), request.mostCatchesPlayerId(), "mostCatchesPlayerId");
         Player manOfMatchPlayer = validateMatchPlayer(match.getId(), request.manOfMatchPlayerId(), "manOfMatchPlayerId");
-        Player longestSixPlayer = validateMatchPlayer(match.getId(), request.longestSixPlayerId(), "longestSixPlayerId");
+        Player bestEconomyBowlerPlayer = validateMatchPlayer(match.getId(), resolveBestEconomyBowlerPlayerId(request), "bestEconomyBowlerPlayerId");
         Player bestStrikerPlayer = validateMatchPlayer(match.getId(), request.bestStrikerPlayerId(), "bestStrikerPlayerId");
 
         prediction.applySelections(
@@ -132,11 +138,41 @@ public class PredictionService {
                 mostFoursPlayer,
                 mostCatchesPlayer,
                 manOfMatchPlayer,
-                longestSixPlayer,
+                bestEconomyBowlerPlayer,
                 bestStrikerPlayer,
                 request.predictedTeam1Score(),
                 request.predictedTeam2Score()
         );
+    }
+
+    private Team resolvePredictedTossWinnerTeam(Prediction prediction, Match match, Long requestedTeamId) {
+        if (!isTossWinnerLocked(match)) {
+            if (requestedTeamId == null) {
+                throw new IllegalArgumentException("predictedTossWinnerTeamId is required before toss prediction lock time");
+            }
+            return validateRequiredTeam(match, requestedTeamId, "predictedTossWinnerTeamId");
+        }
+
+        Team existingSelection = prediction.getPredictedTossWinnerTeam();
+        if (requestedTeamId == null) {
+            return existingSelection;
+        }
+
+        if (existingSelection != null && existingSelection.getId().equals(requestedTeamId)) {
+            return existingSelection;
+        }
+
+        throw new IllegalArgumentException("Toss winner prediction is locked 30 minutes before the scheduled start time.");
+    }
+
+    private Long resolveBestEconomyBowlerPlayerId(PredictionRequestDto request) {
+        Long playerId = request.bestEconomyBowlerPlayerId() != null
+                ? request.bestEconomyBowlerPlayerId()
+                : request.longestSixPlayerId();
+        if (playerId == null) {
+            throw new IllegalArgumentException("bestEconomyBowlerPlayerId is required");
+        }
+        return playerId;
     }
 
     private Match getMatch(Long matchId) {
@@ -150,7 +186,19 @@ public class PredictionService {
         }
     }
 
-    private Team validateTeam(Match match, Long teamId, String fieldName) {
+    private Team validateRequiredTeam(Match match, Long teamId, String fieldName) {
+        Team team = validateOptionalTeam(match, teamId, fieldName);
+        if (team == null) {
+            throw new IllegalArgumentException(fieldName + " is required");
+        }
+        return team;
+    }
+
+    private Team validateOptionalTeam(Match match, Long teamId, String fieldName) {
+        if (teamId == null) {
+            return null;
+        }
+
         if (!match.getTeam1().getId().equals(teamId) && !match.getTeam2().getId().equals(teamId)) {
             throw new IllegalArgumentException(fieldName + " must be one of the match teams");
         }
@@ -172,6 +220,14 @@ public class PredictionService {
         return matchStatusResolver.resolve(match) != MatchStatus.UPCOMING;
     }
 
+    private boolean isTossWinnerLocked(Match match) {
+        Instant tossLockInstant = match.getMatchStartTime()
+                .atZone(ZoneId.of(match.getTimezone()))
+                .minusMinutes(30)
+                .toInstant();
+        return !Instant.now(clock).isBefore(tossLockInstant);
+    }
+
     private void syncLockState(Prediction prediction) {
         if (!prediction.isLocked() && shouldLock(prediction.getMatch())) {
             prediction.markLocked();
@@ -180,6 +236,7 @@ public class PredictionService {
     }
 
     public PredictionResponseDto toResponse(Prediction prediction) {
+        MatchPlayerDto bestEconomyBowler = toPlayerSummary(prediction.getBestEconomyBowlerPlayer());
         return new PredictionResponseDto(
                 prediction.getId(),
                 prediction.getMatch().getId(),
@@ -196,11 +253,13 @@ public class PredictionService {
                 toPlayerSummary(prediction.getMostFoursPlayer()),
                 toPlayerSummary(prediction.getMostCatchesPlayer()),
                 toPlayerSummary(prediction.getManOfMatchPlayer()),
-                toPlayerSummary(prediction.getLongestSixPlayer()),
+                bestEconomyBowler,
+                bestEconomyBowler,
                 toPlayerSummary(prediction.getBestStrikerPlayer()),
                 prediction.getPredictedTeam1Score(),
                 prediction.getPredictedTeam2Score(),
                 prediction.isLocked(),
+                isTossWinnerLocked(prediction.getMatch()),
                 prediction.getPointsAwarded(),
                 prediction.getScoredAt(),
                 prediction.getSubmittedAt(),
@@ -209,10 +268,16 @@ public class PredictionService {
     }
 
     private TeamSummaryDto toTeamSummary(Team team) {
+        if (team == null) {
+            return null;
+        }
         return new TeamSummaryDto(team.getId(), team.getName(), team.getCode());
     }
 
     private MatchPlayerDto toPlayerSummary(Player player) {
+        if (player == null) {
+            return null;
+        }
         return new MatchPlayerDto(player.getId(), player.getFullName(), player.getTeam().getId(), player.getTeam().getCode(), player.getRole() == null ? null : player.getRole().name());
     }
 }

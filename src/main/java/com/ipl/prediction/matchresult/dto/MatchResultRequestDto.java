@@ -35,6 +35,9 @@ public record MatchResultRequestDto(
         @Positive(message = "manOfMatchPlayerId must be positive")
         Long manOfMatchPlayerId,
 
+        @Positive(message = "bestEconomyBowlerPlayerId must be positive")
+        Long bestEconomyBowlerPlayerId,
+
         @Positive(message = "longestSixPlayerId must be positive")
         Long longestSixPlayerId,
 

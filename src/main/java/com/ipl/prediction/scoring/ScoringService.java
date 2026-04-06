@@ -3,6 +3,7 @@ package com.ipl.prediction.scoring;
 import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
+import com.fasterxml.jackson.databind.node.ObjectNode;
 import com.ipl.prediction.common.exception.NotFoundException;
 import com.ipl.prediction.leaderboard.ScoreDetailMapper;
 import com.ipl.prediction.match.Match;
@@ -130,24 +131,24 @@ public class ScoringService {
         Map<String, Object> breakdown = new LinkedHashMap<>();
 
         if (matchResult.getResultStatus() == ResultStatus.ABANDONED || matchResult.getResultStatus() == ResultStatus.NO_RESULT) {
-            breakdown.put("status", Map.of(
-                    "resultStatus", matchResult.getResultStatus().name(),
-                    "points", 0,
-                    "reason", matchResult.getResultStatus() == ResultStatus.ABANDONED ? "Match abandoned" : "Match had no result"
-            ));
+            Map<String, Object> status = new LinkedHashMap<>();
+            status.put("resultStatus", matchResult.getResultStatus().name());
+            status.put("points", 0);
+            status.put("reason", matchResult.getResultStatus() == ResultStatus.ABANDONED ? "Match abandoned" : "Match had no result");
+            breakdown.put("status", status);
             return new ScoredPrediction(0, toJson(breakdown));
         }
 
         int totalPoints = 0;
         totalPoints += exactField(breakdown, "winner", prediction.getPredictedWinnerTeam().getId(), matchResult.getActualWinnerTeam().getId(), ScoringConstants.WINNER_POINTS);
-        totalPoints += exactField(breakdown, "tossWinner", prediction.getPredictedTossWinnerTeam().getId(), matchResult.getActualTossWinnerTeam().getId(), ScoringConstants.TOSS_WINNER_POINTS);
+        totalPoints += exactField(breakdown, "tossWinner", prediction.getPredictedTossWinnerTeam() == null ? null : prediction.getPredictedTossWinnerTeam().getId(), matchResult.getActualTossWinnerTeam().getId(), ScoringConstants.TOSS_WINNER_POINTS);
         totalPoints += exactField(breakdown, "highestRunScorer", prediction.getHighestRunScorerPlayer().getId(), matchResult.getHighestRunScorerPlayer().getId(), ScoringConstants.HIGHEST_RUN_SCORER_POINTS);
         totalPoints += exactField(breakdown, "highestWicketTaker", prediction.getHighestWicketTakerPlayer().getId(), matchResult.getHighestWicketTakerPlayer().getId(), ScoringConstants.HIGHEST_WICKET_TAKER_POINTS);
         totalPoints += exactField(breakdown, "mostSixes", prediction.getMostSixesPlayer().getId(), matchResult.getMostSixesPlayer().getId(), ScoringConstants.MOST_SIXES_POINTS);
         totalPoints += exactField(breakdown, "mostFours", prediction.getMostFoursPlayer().getId(), matchResult.getMostFoursPlayer().getId(), ScoringConstants.MOST_FOURS_POINTS);
         totalPoints += exactField(breakdown, "mostCatches", prediction.getMostCatchesPlayer().getId(), matchResult.getMostCatchesPlayer().getId(), ScoringConstants.MOST_CATCHES_POINTS);
         totalPoints += exactField(breakdown, "manOfTheMatch", prediction.getManOfMatchPlayer().getId(), matchResult.getManOfMatchPlayer().getId(), ScoringConstants.MAN_OF_THE_MATCH_POINTS);
-        totalPoints += exactField(breakdown, "longestSix", prediction.getLongestSixPlayer().getId(), matchResult.getLongestSixPlayer().getId(), ScoringConstants.LONGEST_SIX_POINTS);
+        totalPoints += exactField(breakdown, "bestEconomyBowler", prediction.getBestEconomyBowlerPlayer().getId(), matchResult.getBestEconomyBowlerPlayer().getId(), ScoringConstants.BEST_ECONOMY_BOWLER_POINTS);
         totalPoints += exactField(breakdown, "bestStriker", prediction.getBestStrikerPlayer().getId(), matchResult.getBestStrikerPlayer().getId(), ScoringConstants.BEST_STRIKER_POINTS);
         totalPoints += scoreField(breakdown, "team1Score", prediction.getPredictedTeam1Score(), matchResult.getActualTeam1Score());
         totalPoints += scoreField(breakdown, "team2Score", prediction.getPredictedTeam2Score(), matchResult.getActualTeam2Score());
@@ -164,7 +165,7 @@ public class ScoringService {
                 || matchResult.getMostFoursPlayer() == null
                 || matchResult.getMostCatchesPlayer() == null
                 || matchResult.getManOfMatchPlayer() == null
-                || matchResult.getLongestSixPlayer() == null
+                || matchResult.getBestEconomyBowlerPlayer() == null
                 || matchResult.getBestStrikerPlayer() == null
                 || matchResult.getActualTeam1Score() == null
                 || matchResult.getActualTeam2Score() == null) {
@@ -174,23 +175,23 @@ public class ScoringService {
 
     private int exactField(Map<String, Object> breakdown, String key, Long predicted, Long actual, int configuredPoints) {
         int awarded = calculateExactMatchPoints(predicted, actual, configuredPoints);
-        breakdown.put(key, Map.of(
-                "predicted", predicted,
-                "actual", actual,
-                "matched", awarded > 0,
-                "points", awarded
-        ));
+        Map<String, Object> entry = new LinkedHashMap<>();
+        entry.put("predicted", predicted);
+        entry.put("actual", actual);
+        entry.put("matched", awarded > 0);
+        entry.put("points", awarded);
+        breakdown.put(key, entry);
         return awarded;
     }
 
     private int scoreField(Map<String, Object> breakdown, String key, Integer predicted, Integer actual) {
         int awarded = calculateScoreClosenessPoints(predicted, actual);
-        breakdown.put(key, Map.of(
-                "predicted", predicted,
-                "actual", actual,
-                "difference", Math.abs(predicted - actual),
-                "points", awarded
-        ));
+        Map<String, Object> entry = new LinkedHashMap<>();
+        entry.put("predicted", predicted);
+        entry.put("actual", actual);
+        entry.put("difference", Math.abs(predicted - actual));
+        entry.put("points", awarded);
+        breakdown.put(key, entry);
         return awarded;
     }
 
@@ -207,7 +208,11 @@ public class ScoringService {
             return objectMapper.nullNode();
         }
         try {
-            return objectMapper.readTree(scoreBreakdownJson);
+            JsonNode parsed = objectMapper.readTree(scoreBreakdownJson);
+            if (parsed instanceof ObjectNode objectNode && objectNode.get("bestEconomyBowler") == null && objectNode.get("longestSix") != null) {
+                objectNode.set("bestEconomyBowler", objectNode.get("longestSix"));
+            }
+            return parsed;
         } catch (JsonProcessingException exception) {
             throw new IllegalStateException("Failed to parse score breakdown", exception);
         }

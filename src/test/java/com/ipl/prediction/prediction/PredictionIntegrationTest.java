@@ -2,6 +2,7 @@ package com.ipl.prediction.prediction;
 
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
+import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc;
@@ -49,6 +50,22 @@ class PredictionIntegrationTest {
         }
     }
 
+    @BeforeEach
+    void resetMutableTables() {
+        jdbcTemplate.update("DELETE FROM predictions");
+        jdbcTemplate.update("DELETE FROM match_results");
+        jdbcTemplate.update("DELETE FROM app_user");
+        jdbcTemplate.update("UPDATE matches SET status = 'UPCOMING' WHERE id IN (1, 2, 3, 4, 5)");
+        jdbcTemplate.update("UPDATE matches SET status = 'COMPLETED' WHERE id IN (6, 7)");
+        jdbcTemplate.update("UPDATE matches SET status = 'LIVE' WHERE id = 8");
+        jdbcTemplate.update("UPDATE matches SET status = 'ABANDONED' WHERE id = 9");
+        jdbcTemplate.update("UPDATE matches SET match_start_time = TIMESTAMP '2026-03-20 17:00:00', timezone = 'Asia/Kolkata' WHERE id = 1");
+        jdbcTemplate.update("UPDATE matches SET match_start_time = TIMESTAMP '2026-03-20 18:30:00', timezone = 'Asia/Kolkata' WHERE id = 2");
+        jdbcTemplate.update("UPDATE matches SET match_start_time = TIMESTAMP '2026-03-21 18:00:00', timezone = 'Asia/Kolkata' WHERE id = 3");
+        jdbcTemplate.update("UPDATE matches SET match_start_time = TIMESTAMP '2026-03-22 14:00:00', timezone = 'Asia/Kolkata' WHERE id = 4");
+        jdbcTemplate.update("UPDATE matches SET match_start_time = TIMESTAMP '2026-03-22 18:00:00', timezone = 'Asia/Kolkata' WHERE id = 5");
+    }
+
     @Test
     void createsPredictionSuccessfully() throws Exception {
         AuthSession session = authenticate("+919700000001");
@@ -56,7 +73,7 @@ class PredictionIntegrationTest {
         mockMvc.perform(post("/api/predictions")
                         .header("Authorization", "Bearer " + session.token())
                         .contentType(MediaType.APPLICATION_JSON)
-                        .content(validPredictionJson(1, 1, 2, 1, 21, 5, 6, 17, 18, 3, 4, 182, 176)))
+                        .content(validPredictionJson(1, 1, 2L, 1, 21, 5, 6, 17, 18, 3, 4, 182, 176)))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.success").value(true))
                 .andExpect(jsonPath("$.message").value("Prediction created successfully"))
@@ -67,19 +84,33 @@ class PredictionIntegrationTest {
     }
 
     @Test
+    void allowsCreatingPredictionAfterTossLockWithoutTossWinner() throws Exception {
+        jdbcTemplate.update("UPDATE matches SET match_start_time = TIMESTAMP '2026-03-20 15:45:00', timezone = 'Asia/Kolkata', status = 'UPCOMING' WHERE id = 1");
+        AuthSession session = authenticate("+919700000010");
+
+        mockMvc.perform(post("/api/predictions")
+                        .header("Authorization", "Bearer " + session.token())
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content(validPredictionJson(1, 1, null, 1, 21, 5, 6, 17, 18, 3, 4, 182, 176)))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.data.isTossWinnerLocked").value(true))
+                .andExpect(jsonPath("$.data.predictedTossWinnerTeam").isEmpty());
+    }
+
+    @Test
     void updatesPredictionSuccessfullyBeforeMatchStart() throws Exception {
         AuthSession session = authenticate("+919700000002");
 
         mockMvc.perform(post("/api/predictions")
                         .header("Authorization", "Bearer " + session.token())
                         .contentType(MediaType.APPLICATION_JSON)
-                        .content(validPredictionJson(1, 1, 2, 1, 21, 5, 6, 17, 18, 3, 4, 182, 176)))
+                        .content(validPredictionJson(1, 1, 2L, 1, 21, 5, 6, 17, 18, 3, 4, 182, 176)))
                 .andExpect(status().isOk());
 
         mockMvc.perform(put("/api/predictions/1")
                         .header("Authorization", "Bearer " + session.token())
                         .contentType(MediaType.APPLICATION_JSON)
-                        .content(validPredictionJson(1, 2, 1, 13, 9, 18, 20, 17, 16, 19, 5, 190, 181)))
+                        .content(validPredictionJson(1, 2, 1L, 13, 9, 18, 20, 17, 16, 19, 5, 190, 181)))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.message").value("Prediction updated successfully"))
                 .andExpect(jsonPath("$.data.predictedWinnerTeam.code").value("CSK"))
@@ -95,7 +126,7 @@ class PredictionIntegrationTest {
         mockMvc.perform(put("/api/predictions/6")
                         .header("Authorization", "Bearer " + session.token())
                         .contentType(MediaType.APPLICATION_JSON)
-                        .content(validPredictionJson(6, 1, 3, 1, 33, 5, 25, 27, 28, 29, 30, 180, 175)))
+                        .content(validPredictionJson(6, 1, 3L, 1, 33, 5, 25, 27, 28, 29, 30, 180, 175)))
                 .andExpect(status().isBadRequest())
                 .andExpect(jsonPath("$.message").value("Prediction closed for this match. Editing is allowed only before the scheduled start time."));
     }
@@ -107,7 +138,7 @@ class PredictionIntegrationTest {
         mockMvc.perform(post("/api/predictions")
                         .header("Authorization", "Bearer " + session.token())
                         .contentType(MediaType.APPLICATION_JSON)
-                        .content(validPredictionJson(1, 10, 2, 1, 21, 5, 6, 17, 18, 3, 4, 182, 176)))
+                        .content(validPredictionJson(1, 10, 2L, 1, 21, 5, 6, 17, 18, 3, 4, 182, 176)))
                 .andExpect(status().isBadRequest())
                 .andExpect(jsonPath("$.message").value("predictedWinnerTeamId must be one of the match teams"));
     }
@@ -119,7 +150,7 @@ class PredictionIntegrationTest {
         mockMvc.perform(post("/api/predictions")
                         .header("Authorization", "Bearer " + session.token())
                         .contentType(MediaType.APPLICATION_JSON)
-                        .content(validPredictionJson(1, 1, 2, 25, 21, 5, 6, 17, 18, 3, 4, 182, 176)))
+                        .content(validPredictionJson(1, 1, 2L, 25, 21, 5, 6, 17, 18, 3, 4, 182, 176)))
                 .andExpect(status().isBadRequest())
                 .andExpect(jsonPath("$.message").value("highestRunScorerPlayerId must belong to the match squad"));
     }
@@ -131,13 +162,13 @@ class PredictionIntegrationTest {
         mockMvc.perform(post("/api/predictions")
                         .header("Authorization", "Bearer " + session.token())
                         .contentType(MediaType.APPLICATION_JSON)
-                        .content(validPredictionJson(1, 1, 2, 1, 21, 5, 6, 17, 18, 3, 4, 182, 176)))
+                        .content(validPredictionJson(1, 1, 2L, 1, 21, 5, 6, 17, 18, 3, 4, 182, 176)))
                 .andExpect(status().isOk());
 
         mockMvc.perform(post("/api/predictions")
                         .header("Authorization", "Bearer " + session.token())
                         .contentType(MediaType.APPLICATION_JSON)
-                        .content(validPredictionJson(1, 1, 2, 1, 21, 5, 6, 17, 18, 3, 4, 182, 176)))
+                        .content(validPredictionJson(1, 1, 2L, 1, 21, 5, 6, 17, 18, 3, 4, 182, 176)))
                 .andExpect(status().isBadRequest())
                 .andExpect(jsonPath("$.message").value("Prediction already exists for this match"));
     }
@@ -149,7 +180,7 @@ class PredictionIntegrationTest {
         mockMvc.perform(post("/api/predictions")
                         .header("Authorization", "Bearer " + session.token())
                         .contentType(MediaType.APPLICATION_JSON)
-                        .content(validPredictionJson(1, 1, 2, 1, 21, 5, 6, 17, 18, 3, 4, 182, 176)))
+                        .content(validPredictionJson(1, 1, 2L, 1, 21, 5, 6, 17, 18, 3, 4, 182, 176)))
                 .andExpect(status().isOk());
 
         mockMvc.perform(get("/api/predictions/1")
@@ -167,13 +198,13 @@ class PredictionIntegrationTest {
         mockMvc.perform(post("/api/predictions")
                         .header("Authorization", "Bearer " + session.token())
                         .contentType(MediaType.APPLICATION_JSON)
-                        .content(validPredictionJson(1, 1, 2, 1, 21, 5, 6, 17, 18, 3, 4, 182, 176)))
+                        .content(validPredictionJson(1, 1, 2L, 1, 21, 5, 6, 17, 18, 3, 4, 182, 176)))
                 .andExpect(status().isOk());
 
         mockMvc.perform(post("/api/predictions")
                         .header("Authorization", "Bearer " + session.token())
                         .contentType(MediaType.APPLICATION_JSON)
-                        .content(validPredictionJson(3, 5, 6, 50, 69, 51, 54, 67, 63, 62, 65, 201, 189)))
+                        .content(validPredictionJson(3, 5, 6L, 50, 69, 51, 54, 67, 63, 62, 65, 201, 189)))
                 .andExpect(status().isOk());
 
         mockMvc.perform(get("/api/predictions/me")
@@ -190,7 +221,7 @@ class PredictionIntegrationTest {
         mockMvc.perform(post("/api/predictions")
                         .header("Authorization", "Bearer " + session.token())
                         .contentType(MediaType.APPLICATION_JSON)
-                        .content(validPredictionJson(1, 1, 2, 1, 21, 5, 6, 17, 18, 3, 4, 301, 176)))
+                        .content(validPredictionJson(1, 1, 2L, 1, 21, 5, 6, 17, 18, 3, 4, 301, 176)))
                 .andExpect(status().isBadRequest())
                 .andExpect(jsonPath("$.message").value("Validation failed"));
     }
@@ -221,14 +252,14 @@ class PredictionIntegrationTest {
     private String validPredictionJson(
             long matchId,
             long predictedWinnerTeamId,
-            long predictedTossWinnerTeamId,
+            Long predictedTossWinnerTeamId,
             long highestRunScorerPlayerId,
             long highestWicketTakerPlayerId,
             long mostSixesPlayerId,
             long mostFoursPlayerId,
             long mostCatchesPlayerId,
             long manOfMatchPlayerId,
-            long longestSixPlayerId,
+            long bestEconomyBowlerPlayerId,
             long bestStrikerPlayerId,
             int predictedTeam1Score,
             int predictedTeam2Score
@@ -243,7 +274,8 @@ class PredictionIntegrationTest {
         payload.put("mostFoursPlayerId", mostFoursPlayerId);
         payload.put("mostCatchesPlayerId", mostCatchesPlayerId);
         payload.put("manOfMatchPlayerId", manOfMatchPlayerId);
-        payload.put("longestSixPlayerId", longestSixPlayerId);
+        payload.put("bestEconomyBowlerPlayerId", bestEconomyBowlerPlayerId);
+        payload.put("longestSixPlayerId", bestEconomyBowlerPlayerId);
         payload.put("bestStrikerPlayerId", bestStrikerPlayerId);
         payload.put("predictedTeam1Score", predictedTeam1Score);
         payload.put("predictedTeam2Score", predictedTeam2Score);
@@ -257,17 +289,14 @@ class PredictionIntegrationTest {
                     user_id, match_id, predicted_winner_team_id, predicted_toss_winner_team_id,
                     highest_run_scorer_player_id, highest_wicket_taker_player_id, most_sixes_player_id,
                     most_fours_player_id, most_catches_player_id, man_of_match_player_id,
-                    longest_six_player_id, best_striker_player_id, predicted_team1_score,
+                    best_economy_bowler_player_id, longest_six_player_id, best_striker_player_id, predicted_team1_score,
                     predicted_team2_score, is_locked
-                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                 """,
-                userId, 6L, 1L, 3L, 1L, 33L, 5L, 25L, 27L, 28L, 29L, 30L, 180, 175, false
+                userId, 6L, 1L, 3L, 1L, 33L, 5L, 25L, 27L, 28L, 29L, 29L, 30L, 180, 175, false
         );
     }
 
     private record AuthSession(String token, Long userId) {
     }
 }
-
-
-

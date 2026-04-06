@@ -64,8 +64,12 @@ public class MatchResult {
     private Player manOfMatchPlayer;
 
     @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "best_economy_bowler_player_id")
+    private Player bestEconomyBowlerPlayer;
+
+    @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "longest_six_player_id")
-    private Player longestSixPlayer;
+    private Player legacyLongestSixPlayer;
 
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "best_striker_player_id")
@@ -115,7 +119,7 @@ public class MatchResult {
             Player mostFoursPlayer,
             Player mostCatchesPlayer,
             Player manOfMatchPlayer,
-            Player longestSixPlayer,
+            Player bestEconomyBowlerPlayer,
             Player bestStrikerPlayer,
             Integer actualTeam1Score,
             Integer actualTeam2Score,
@@ -129,7 +133,8 @@ public class MatchResult {
         this.mostFoursPlayer = mostFoursPlayer;
         this.mostCatchesPlayer = mostCatchesPlayer;
         this.manOfMatchPlayer = manOfMatchPlayer;
-        this.longestSixPlayer = longestSixPlayer;
+        this.bestEconomyBowlerPlayer = bestEconomyBowlerPlayer;
+        this.legacyLongestSixPlayer = bestEconomyBowlerPlayer;
         this.bestStrikerPlayer = bestStrikerPlayer;
         this.actualTeam1Score = actualTeam1Score;
         this.actualTeam2Score = actualTeam2Score;
@@ -146,7 +151,8 @@ public class MatchResult {
     public Player getMostFoursPlayer() { return mostFoursPlayer; }
     public Player getMostCatchesPlayer() { return mostCatchesPlayer; }
     public Player getManOfMatchPlayer() { return manOfMatchPlayer; }
-    public Player getLongestSixPlayer() { return longestSixPlayer; }
+    public Player getBestEconomyBowlerPlayer() { return bestEconomyBowlerPlayer; }
+    public Player getLongestSixPlayer() { return legacyLongestSixPlayer != null ? legacyLongestSixPlayer : bestEconomyBowlerPlayer; }
     public Player getBestStrikerPlayer() { return bestStrikerPlayer; }
     public Integer getActualTeam1Score() { return actualTeam1Score; }
     public Integer getActualTeam2Score() { return actualTeam2Score; }

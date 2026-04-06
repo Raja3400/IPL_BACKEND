@@ -39,7 +39,7 @@ public class Prediction {
     private Team predictedWinnerTeam;
 
     @ManyToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name = "predicted_toss_winner_team_id", nullable = false)
+    @JoinColumn(name = "predicted_toss_winner_team_id")
     private Team predictedTossWinnerTeam;
 
     @ManyToOne(fetch = FetchType.LAZY)
@@ -67,8 +67,12 @@ public class Prediction {
     private Player manOfMatchPlayer;
 
     @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "best_economy_bowler_player_id", nullable = false)
+    private Player bestEconomyBowlerPlayer;
+
+    @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "longest_six_player_id", nullable = false)
-    private Player longestSixPlayer;
+    private Player legacyLongestSixPlayer;
 
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "best_striker_player_id", nullable = false)
@@ -127,7 +131,7 @@ public class Prediction {
             Player mostFoursPlayer,
             Player mostCatchesPlayer,
             Player manOfMatchPlayer,
-            Player longestSixPlayer,
+            Player bestEconomyBowlerPlayer,
             Player bestStrikerPlayer,
             int predictedTeam1Score,
             int predictedTeam2Score
@@ -140,7 +144,8 @@ public class Prediction {
         this.mostFoursPlayer = mostFoursPlayer;
         this.mostCatchesPlayer = mostCatchesPlayer;
         this.manOfMatchPlayer = manOfMatchPlayer;
-        this.longestSixPlayer = longestSixPlayer;
+        this.bestEconomyBowlerPlayer = bestEconomyBowlerPlayer;
+        this.legacyLongestSixPlayer = bestEconomyBowlerPlayer;
         this.bestStrikerPlayer = bestStrikerPlayer;
         this.predictedTeam1Score = predictedTeam1Score;
         this.predictedTeam2Score = predictedTeam2Score;
@@ -167,7 +172,8 @@ public class Prediction {
     public Player getMostFoursPlayer() { return mostFoursPlayer; }
     public Player getMostCatchesPlayer() { return mostCatchesPlayer; }
     public Player getManOfMatchPlayer() { return manOfMatchPlayer; }
-    public Player getLongestSixPlayer() { return longestSixPlayer; }
+    public Player getBestEconomyBowlerPlayer() { return bestEconomyBowlerPlayer; }
+    public Player getLongestSixPlayer() { return legacyLongestSixPlayer != null ? legacyLongestSixPlayer : bestEconomyBowlerPlayer; }
     public Player getBestStrikerPlayer() { return bestStrikerPlayer; }
     public Integer getPredictedTeam1Score() { return predictedTeam1Score; }
     public Integer getPredictedTeam2Score() { return predictedTeam2Score; }

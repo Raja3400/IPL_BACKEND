@@ -33,6 +33,7 @@ public final class ScoreDetailMapper {
     }
 
     public static PredictionSelectionDetailDto toPredictionDetail(Prediction prediction) {
+        MatchPlayerDto bestEconomyBowler = toPlayerSummary(prediction.getBestEconomyBowlerPlayer());
         return new PredictionSelectionDetailDto(
                 toTeamSummary(prediction.getPredictedWinnerTeam()),
                 toTeamSummary(prediction.getPredictedTossWinnerTeam()),
@@ -42,7 +43,8 @@ public final class ScoreDetailMapper {
                 toPlayerSummary(prediction.getMostFoursPlayer()),
                 toPlayerSummary(prediction.getMostCatchesPlayer()),
                 toPlayerSummary(prediction.getManOfMatchPlayer()),
-                toPlayerSummary(prediction.getLongestSixPlayer()),
+                bestEconomyBowler,
+                bestEconomyBowler,
                 toPlayerSummary(prediction.getBestStrikerPlayer()),
                 prediction.getPredictedTeam1Score(),
                 prediction.getPredictedTeam2Score()
@@ -50,6 +52,7 @@ public final class ScoreDetailMapper {
     }
 
     public static ActualResultDetailDto toActualResultDetail(MatchResult matchResult) {
+        MatchPlayerDto bestEconomyBowler = toPlayerSummary(matchResult.getBestEconomyBowlerPlayer());
         return new ActualResultDetailDto(
                 matchResult.getResultStatus().name(),
                 toTeamSummary(matchResult.getActualWinnerTeam()),
@@ -60,7 +63,8 @@ public final class ScoreDetailMapper {
                 toPlayerSummary(matchResult.getMostFoursPlayer()),
                 toPlayerSummary(matchResult.getMostCatchesPlayer()),
                 toPlayerSummary(matchResult.getManOfMatchPlayer()),
-                toPlayerSummary(matchResult.getLongestSixPlayer()),
+                bestEconomyBowler,
+                bestEconomyBowler,
                 toPlayerSummary(matchResult.getBestStrikerPlayer()),
                 matchResult.getActualTeam1Score(),
                 matchResult.getActualTeam2Score()
